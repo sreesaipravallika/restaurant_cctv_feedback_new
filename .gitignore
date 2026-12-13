@@ -11,10 +11,9 @@ orders.csv
 kot.csv
 item_report.csv
 
-# real data: never upload customer footage or results
-uploads/
-results/
-*.mp4
-*.avi
-*.mov
-*.mkv
+# generated sample data (recreate with: python demo_data.py)
+table_timeline.csv
+person_sessions.csv
+orders.csv
+kot.csv
+item_report.csv
