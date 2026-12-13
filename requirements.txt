@@ -1,0 +1,7 @@
+ultralytics
+opencv-python
+pandas
+numpy
+matplotlib
+plotly
+streamlit==1.68.0
